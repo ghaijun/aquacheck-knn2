@@ -1,0 +1,4 @@
+Skenario,Akurasi,Precision,Recall,F1,MAE,MSE
+Baseline mayoritas,0.6098,0.0,0.0,0.0,0.3902,0.3902
+KNN tanpa normalisasi,0.5655,0.4427,0.4375,0.4401,0.4345,0.4345
+KNN + standardisasi,0.5671,0.4386,0.3906,0.4132,0.4329,0.4329
